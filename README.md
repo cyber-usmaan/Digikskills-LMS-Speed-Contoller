@@ -8,7 +8,7 @@ A lightweight browser extension designed to enhance the DigiSkills LMS experienc
 
 ## Features
 *   **Auto-Skip Intro:** Automatically skips the first 10 seconds of a video.
-*   **Custom Speed Hotkeys:** Use `<` and `>` to decrease or increase video playback speed up to 4.0x.
+*   **Custom Speed Hotkeys:** Use `Shift + <` and `Shift + >` to decrease or increase video playback speed up to 4.0x.
 *   **Live Speed Tracking:** Displays the real-time playback speed.
 
 ## Installation (Developer Mode)
