@@ -1,0 +1,50 @@
+.ds-speed-controller {
+  position: fixed;
+  bottom: 12px;
+  left: 12px;
+  z-index: 999999;
+  background: rgba(0, 0, 0, 0.85);
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-family: Arial, sans-serif;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  user-select: none;
+  box-shadow: 0px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.ds-speed-controller button {
+  background: #2563eb;
+  color: #ffffff;
+  border: none;
+  padding: 3px 7px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 11px;
+  transition: background 0.15s ease;
+}
+
+.ds-speed-controller button:hover {
+  background: #1d4ed8;
+}
+
+/* Preset buttons styling */
+.ds-speed-controller button.ds-btn-preset {
+  background: #374151;
+  font-weight: normal;
+}
+
+.ds-speed-controller button.ds-btn-preset:hover {
+  background: #4b5563;
+}
+
+.ds-speed-display {
+  font-weight: bold;
+  color: #60a5fa;
+  min-width: 42px;
+  text-align: center;
+}

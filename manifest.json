@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "DigiSkills YouTube Controller",
+  "version": "1.1",
+  "description": "Adds playback speed controls (with an on-screen indicator) and skips the repeated video intro for embedded YouTube videos on DigiSkills LMS.",
+  "permissions": ["scripting"],
+  "host_permissions": [
+    "https://lms.digiskills.pk/*",
+    "https://www.youtube.com/*",
+    "https://www.youtube-nocookie.com/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.youtube.com/embed/*",
+        "https://www.youtube-nocookie.com/embed/*"
+      ],
+      "js": ["content.js"],
+      "css": ["styles.css"],
+      "all_frames": true,
+      "run_at": "document_idle"
+    }
+  ]
+}
