@@ -1,4 +1,4 @@
-# DigiSkills YouTube Controller
+# DigiSkills LMS Speedcontrol Plugin for Chrome
 
 A lightweight browser extension designed to enhance the DigiSkills LMS experience. It provides custom playback controls and automates progress tracking for embedded YouTube videos.
 
